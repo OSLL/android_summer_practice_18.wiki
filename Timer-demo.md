@@ -1,3 +1,4 @@
+{
 class MainActivity : AppCompatActivity() {
 
     var timer: Timer? = null
@@ -27,4 +28,5 @@ class MainActivity : AppCompatActivity() {
             }
         }
     }
+}
 }
